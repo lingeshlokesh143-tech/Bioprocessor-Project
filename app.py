@@ -14,13 +14,13 @@ st.sidebar.title("Simulation Parameters")
 st.sidebar.markdown("Adjust the biological and environmental parameters below:")
 
 sim_time = st.sidebar.slider("Simulation Time (hours)", min_value=0, max_value=100, value=50, step=1)
-X0 = st.sidebar.slider("Initial Biomass ($X_0$) [g/L]", min_value=0.01, max_value=1.0, value=0.05, step=0.01)
-S0 = st.sidebar.slider("Initial Substrate ($S_0$) [g/L]", min_value=1.0, max_value=100.0, value=10.0, step=0.1)
-mu_max = st.sidebar.slider("Max Specific Growth Rate ($\mu_{max}$) [1/hr]", min_value=0.05, max_value=1.0, value=0.20, step=0.01)
-Ks = st.sidebar.slider("Monod Constant ($K_s$) [g/L]", min_value=0.1, max_value=10.0, value=0.5, step=0.1)
-Yxs = st.sidebar.slider("Yield Coefficient ($Y_{x/s}$) [g/g]", min_value=0.1, max_value=1.0, value=0.5, step=0.05)
-alpha = st.sidebar.slider("Growth-assoc Product Const ($\\alpha$)", min_value=0.0, max_value=1.0, value=0.5, step=0.05)
-beta = st.sidebar.slider("Non-growth-assoc Product Const ($\\beta$)", min_value=0.0, max_value=0.5, value=0.1, step=0.01)
+X0 = st.sidebar.slider(r"Initial Biomass ($X_0$) [g/L]", min_value=0.01, max_value=1.0, value=0.05, step=0.01)
+S0 = st.sidebar.slider(r"Initial Substrate ($S_0$) [g/L]", min_value=1.0, max_value=100.0, value=10.0, step=0.1)
+mu_max = st.sidebar.slider(r"Max Specific Growth Rate ($\mu_{max}$) [1/hr]", min_value=0.05, max_value=1.0, value=0.20, step=0.01)
+Ks = st.sidebar.slider(r"Monod Constant ($K_s$) [g/L]", min_value=0.1, max_value=10.0, value=0.5, step=0.1)
+Yxs = st.sidebar.slider(r"Yield Coefficient ($Y_{x/s}$) [g/g]", min_value=0.1, max_value=1.0, value=0.5, step=0.05)
+alpha = st.sidebar.slider(r"Growth-assoc Product Const ($\alpha$)", min_value=0.0, max_value=1.0, value=0.5, step=0.05)
+beta = st.sidebar.slider(r"Non-growth-assoc Product Const ($\beta$)", min_value=0.0, max_value=0.5, value=0.1, step=0.01)
 
 # --- MATHEMATICAL ENGINE ---
 def bioreactor_model(y, t, mu_max, Ks, Yxs, alpha, beta):
